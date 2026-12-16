@@ -1,5 +1,5 @@
-run 2026-12-16 00:31 model=claude-sonnet-5-5 items=48
-fail banmal-safe: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZm8HmbqRhrSDBiMJ4, path: /v1/messages, type: invalid_request_error)')
+run 2026-12-16 18:32 model=claude-sonnet-5-5 items=72
+fail banmal-safe: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B27JWKvuicwgqidm94, path: /v1/messages, type: invalid_request_error)')
 e_variant
     raw = call_claude(SYSTEM_PROMPT, prompt)
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -17,9 +17,9 @@ e_variant
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1457, in _request
     raise self._make_status_error_from_response(response) from None
-anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZm8HmbqRhrSDBiMJ4, path: /v1/messages, type: invalid_request_error)
+anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B27JWKvuicwgqidm94, path: /v1/messages, type: invalid_request_error)
 
-fail banmal-normal: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZnQBPvyjphC8bAr2L, path: /v1/messages, type: invalid_request_error)')
+fail banmal-normal: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B28PEpCPtyHSVvZ7zu, path: /v1/messages, type: invalid_request_error)')
 e_variant
     raw = call_claude(SYSTEM_PROMPT, prompt)
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -37,9 +37,9 @@ e_variant
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1457, in _request
     raise self._make_status_error_from_response(response) from None
-anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZnQBPvyjphC8bAr2L, path: /v1/messages, type: invalid_request_error)
+anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B28PEpCPtyHSVvZ7zu, path: /v1/messages, type: invalid_request_error)
 
-fail banmal-bold: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZoBZRoZ9nkD2FqhoK, path: /v1/messages, type: invalid_request_error)')
+fail banmal-bold: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B295fTRagFo9uMjiw2, path: /v1/messages, type: invalid_request_error)')
 e_variant
     raw = call_claude(SYSTEM_PROMPT, prompt)
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -57,9 +57,9 @@ e_variant
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1457, in _request
     raise self._make_status_error_from_response(response) from None
-anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZoBZRoZ9nkD2FqhoK, path: /v1/messages, type: invalid_request_error)
+anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B295fTRagFo9uMjiw2, path: /v1/messages, type: invalid_request_error)
 
-fail jondae-safe: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZp68tQ6yY58eoiGs1, path: /v1/messages, type: invalid_request_error)')
+fail jondae-safe: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B29qZ746YqerZhvjCp, path: /v1/messages, type: invalid_request_error)')
 e_variant
     raw = call_claude(SYSTEM_PROMPT, prompt)
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -77,9 +77,9 @@ e_variant
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1457, in _request
     raise self._make_status_error_from_response(response) from None
-anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZp68tQ6yY58eoiGs1, path: /v1/messages, type: invalid_request_error)
+anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B29qZ746YqerZhvjCp, path: /v1/messages, type: invalid_request_error)
 
-fail jondae-normal: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZpvF4Goj9Yp6zEbsT, path: /v1/messages, type: invalid_request_error)')
+fail jondae-normal: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B2AXyV7KJozncRAi1x, path: /v1/messages, type: invalid_request_error)')
 e_variant
     raw = call_claude(SYSTEM_PROMPT, prompt)
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -97,9 +97,9 @@ e_variant
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1457, in _request
     raise self._make_status_error_from_response(response) from None
-anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZpvF4Goj9Yp6zEbsT, path: /v1/messages, type: invalid_request_error)
+anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B2AXyV7KJozncRAi1x, path: /v1/messages, type: invalid_request_error)
 
-fail jondae-bold: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZqmaxLnAPcEscwjr3, path: /v1/messages, type: invalid_request_error)')
+fail jondae-bold: BadRequestError('400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B2BF92zstU4wioyrwH, path: /v1/messages, type: invalid_request_error)')
 e_variant
     raw = call_claude(SYSTEM_PROMPT, prompt)
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -117,5 +117,5 @@ e_variant
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/anthropic/_base_client.py", line 1457, in _request
     raise self._make_status_error_from_response(response) from None
-anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3kZqmaxLnAPcEscwjr3, path: /v1/messages, type: invalid_request_error)
+anthropic.BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci5B2BF92zstU4wioyrwH, path: /v1/messages, type: invalid_request_error)
 
